@@ -31,7 +31,10 @@ export function About() {
             </p>
             <p>
               Also a peer-reviewed researcher: seven papers across Elsevier and Springer in ML,
-              computer vision and applied AI.
+              computer vision and applied AI.{" "}
+              <a href="/research" className="underline hover:text-foreground transition-colors" style={{ color: "var(--acid)" }}>
+                View research ↗
+              </a>
             </p>
           </div>
         </div>

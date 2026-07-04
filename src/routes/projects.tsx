@@ -1,25 +1,42 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { buildPageHead } from "@/lib/seo";
+import { breadcrumbSchema, itemListSchema } from "@/lib/schema";
 import { Nav } from "@/components/portfolio/Nav";
 import { Footer } from "@/components/portfolio/Footer";
 
+const PROJECTS_TITLE = "Projects — Mithil Mistry";
+const PROJECTS_DESCRIPTION =
+  "A complete index of work by Mithil Mistry — SaaS platforms, games, machine-learning models and embedded systems.";
+
 export const Route = createFileRoute("/projects")({
   component: Projects,
-  head: () => ({
-    meta: [
-      { title: "Projects — Mithil Mistry" },
-      {
-        name: "description",
-        content:
-          "A complete index of work by Mithil Mistry — SaaS platforms, games, machine-learning models and embedded systems.",
-      },
-    ],
-  }),
+  head: () => {
+    const items = PROJECT_GROUPS.flatMap((g) =>
+      g.items.map((w) => ({
+        name: w.title,
+        description: w.note,
+        url: w.link,
+      })),
+    );
+    return buildPageHead({
+      title: PROJECTS_TITLE,
+      description: PROJECTS_DESCRIPTION,
+      path: "/projects",
+      jsonLd: [
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Projects", path: "/projects" },
+        ]),
+        itemListSchema(items),
+      ],
+    });
+  },
 });
 
 type Item = { n: string; year: string; title: string; tag: string; stack: string; note: string; link?: string };
 type Group = { label: string; sec: string; items: Item[] };
 
-const GROUPS: Group[] = [
+export const PROJECT_GROUPS: Group[] = [
   {
     label: "SaaS & Web",
     sec: "A",
@@ -101,16 +118,17 @@ function Projects() {
             <a href="/" className="text-muted-foreground hover:text-foreground transition-colors">↖ Index</a>
             <div className="text-right">22 entries / four domains</div>
           </div>
-          <h1 className="mt-8 font-display leading-[0.85] tracking-[-0.03em] text-[clamp(3rem,11vw,12rem)]">
+          <h1 className="sr-only">Projects by Mithil Mistry</h1>
+          <p className="mt-8 font-display leading-[0.85] tracking-[-0.03em] text-[clamp(3rem,11vw,12rem)]" aria-hidden="true">
             Everything <em className="italic" style={{ color: "var(--ink-soft)" }}>built</em>,
             <br /> in one ledger.
-          </h1>
+          </p>
         </header>
 
-        {GROUPS.map((g) => (
-          <section key={g.sec} className="px-6 md:px-10 py-16 md:py-20 border-b border-foreground/20 last:border-b-0">
+        {PROJECT_GROUPS.map((g) => (
+          <section key={g.sec} aria-labelledby={`projects-${g.sec}`} className="px-6 md:px-10 py-16 md:py-20 border-b border-foreground/20 last:border-b-0">
             <div className="flex items-end justify-between mb-8">
-              <h2 className="font-display text-[clamp(1.8rem,5vw,3.4rem)] leading-none tracking-[-0.02em]">
+              <h2 id={`projects-${g.sec}`} className="font-display text-[clamp(1.8rem,5vw,3.4rem)] leading-none tracking-[-0.02em]">
                 <span className="italic" style={{ color: "var(--ink-soft)" }}>§{g.sec}</span> &nbsp;{g.label}
               </h2>
               <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground hidden md:block">

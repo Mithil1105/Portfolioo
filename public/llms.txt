@@ -1,0 +1,44 @@
+# Mithil Mistry
+
+> Full-stack engineer, founder and ML researcher based in Ahmedabad, Gujarat, India.
+
+## About
+
+Mithil Mistry builds and ships full-stack software, SaaS platforms, games, machine-learning systems and embedded products. He co-founded Byteosaurus, a product studio in Ahmedabad. He holds a B.Tech in Computer Science & Engineering from CHARUSAT University (2022–2026, CGPA 7.88/10) and has seven peer-reviewed papers in Elsevier and Springer venues.
+
+## Expertise
+
+- Full-stack development: React, TypeScript, Node.js, Supabase, PostgreSQL
+- Machine learning & computer vision: TensorFlow, scikit-learn, CNN, LSTM
+- SaaS product engineering, multiplayer games, IoT and embedded systems
+
+## Selected Projects
+
+- PesoWise — https://pesowise.unimisk.com/ — expense & petty-cash SaaS with 500+ users
+- Ops Central — https://ops-central.unimisk.com/ — inventory workflow platform
+- ServiceWise — https://servicewise.unimisk.com/ — fleet & transport operations
+- Anathema — https://anathema.byteosaurus.com/ — multiplayer word game
+- PesoWise, Vibrant Gujarat kiosks, ResuGo, ScoreWise, Amit Fibre Decor
+
+Full project index: https://mithilmistry.com/projects
+
+## Research
+
+Seven peer-reviewed papers in machine learning, computer vision and applied AI — two Elsevier journal articles (Software Impacts) and five Springer conference papers.
+
+Full research index: https://mithilmistry.com/research
+
+## Contact
+
+- Email: Mithil20056mistry@gmail.com
+- Phone: +91 82383 26605
+- Portfolio: https://mithilmistry.com
+- CV: https://mithilmistry.com/cv
+- GitHub: https://github.com/Mithil1105
+- LinkedIn: https://www.linkedin.com/in/mithil-mistry-394a38250
+- ORCID: https://orcid.org/0009-0000-7055-6088
+- Google Scholar: https://scholar.google.com/citations?user=ksO9HzMAAAAJ&hl=en
+
+## Location
+
+Ahmedabad, Gujarat, India

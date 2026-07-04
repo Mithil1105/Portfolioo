@@ -14,9 +14,9 @@ export function Contact() {
             <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">Studio</div>
             <div className="font-display text-2xl group-hover:italic">Mithil20056mistry@gmail.com</div>
           </a>
-          <a href="https://mithilmistry.tech/" target="_blank" rel="noopener" className="group block">
+          <a href="https://mithilmistry.com/" target="_blank" rel="noopener" className="group block">
             <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">Website</div>
-            <div className="font-display text-2xl group-hover:italic">mithilmistry.tech</div>
+            <div className="font-display text-2xl group-hover:italic">mithilmistry.com</div>
           </a>
           <a href="https://github.com/Mithil1105" target="_blank" rel="noopener" className="group block">
             <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">Code</div>

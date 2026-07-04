@@ -72,24 +72,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Ethereal Canvas is a dynamic portfolio template for creatives, featuring interactive 3D elements." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Ethereal Canvas is a dynamic portfolio template for creatives, featuring interactive 3D elements." },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Lovable App" },
-      { name: "twitter:description", content: "Ethereal Canvas is a dynamic portfolio template for creatives, featuring interactive 3D elements." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f65ed711-d087-4de6-b4a8-d74860b9877f/id-preview-c396fcca--3e12593b-2207-4143-a083-4ccacdac59e2.lovable.app-1779690152818.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f65ed711-d087-4de6-b4a8-d74860b9877f/id-preview-c396fcca--3e12593b-2207-4143-a083-4ccacdac59e2.lovable.app-1779690152818.png" },
     ],
     links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
+      { rel: "apple-touch-icon", href: "/portfolio-logo.png" },
+      { rel: "stylesheet", href: appCss },
       {
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap",

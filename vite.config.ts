@@ -10,7 +10,14 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config/dist/index.js";
 // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
 // @cloudflare/vite-plugin builds from this — wrangler.jsonc main alone is insufficient.
 export default defineConfig({
-  nitro: { preset: "vercel" },
+  nitro: {
+    preset: "vercel",
+    output: {
+      dir: "dist",
+      serverDir: "dist/functions/__server.func",
+      publicDir: "dist/static",
+    },
+  },
   tanstackStart: {
     server: { entry: "server" },
   },
